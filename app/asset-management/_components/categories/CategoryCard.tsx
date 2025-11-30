@@ -24,7 +24,7 @@ const CategoryCard = ({
   active_rate_asset,
 }: CategoryCardProps) => {
   return (
-    <div className="w-[280px] h-[280px] p-2 rounded-2xl border border-[#A8D9FF]">
+    <div className=" h-[280px] p-2 rounded-2xl border border-[#A8D9FF]">
       <div className="flex justify-between mb-8">
         <div className="flex items-center gap-2">
           <div

@@ -12,7 +12,7 @@ export interface EventCardProps {
 const EventCard = ({ type, date, user, category }: EventCardProps) => {
   return (
     <div
-      className={`w-60 p-2 rounded-lg relative ${
+      className={`w-58 p-2  rounded-lg relative ${
         type === "delete" ? "bg-[#fef4f5]" : "bg-[#f5fcf9]"
       }`}
     >

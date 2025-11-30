@@ -3,9 +3,9 @@ import Image from "next/image";
 const AssetManagementPanel = () => {
   return (
     <div className="bg-white rounded-2xl mt-4 p-4">
-      <div className="flex justify-between items-center">
+      <div className="flex flex-col lg:flex-row justify-between lg:items-center">
         <h3 className="text-lg font-semibold">Assets Inventory</h3>
-        <button className="bg-[#008fe3] flex  items-center text-[14px] cursor-pointer font-semibold text-white px-4 py-2 rounded-lg">
+        <button className="bg-[#008fe3] flex  w-fit items-center text-[14px] cursor-pointer font-semibold text-white px-4 py-2 rounded-lg">
           <span className="border-r pr-1 border-white">Add Category</span>
           <Image
             src="/icons/bottom-arrow.svg"

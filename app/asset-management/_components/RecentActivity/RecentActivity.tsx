@@ -52,11 +52,11 @@ const RecentActivity = () => {
     },
   ];
   return (
-    <div className="w-[250px] h-[470px] overflow-y-scroll overflow-x-hidden rounded-2xl p-2 pl-[18px] bg-white">
+    <div className="w-[265px] h-[470px]   overflow-y-scroll overflow-x-hidden rounded-2xl p-2   pl-[18px] scroll-pr-3 bg-white">
       <h3 className="text-[16px] text-[#737373] font-semibold">
-        Recent Activity{" "}
+        Recent Activity
       </h3>
-      <div className="space-y-6 mt-4">
+      <div className=" space-y-6 mt-4 ">
         {eventData.map((event, index) => (
           <EventCard
             key={index}
@@ -66,6 +66,7 @@ const RecentActivity = () => {
             category={event.category}
           />
         ))}
+        
       </div>
     </div>
   );

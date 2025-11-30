@@ -32,7 +32,7 @@ export const AssetCard: React.FC<CardProps> = ({
   linkHref = "#",
 }) => {
   return (
-    <div className="w-[360px] h-[180px] bg-[#F0F0F0] rounded-lg p-2">
+    <div className="min-w-[360px] w-[30%] h-[180px] bg-[#F0F0F0] rounded-lg p-2">
       {/* Header Content */}
       <div className="flex items-center space-x-1">
         <div

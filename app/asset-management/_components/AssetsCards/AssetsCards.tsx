@@ -3,7 +3,7 @@ import { AssetCard } from "./AssetCard";
 
 const AssetsCards = () => {
   return (
-    <div className="bg-white rounded-2xl mt-4 px-4 py-3 flex gap-3 ">
+    <div className="bg-white rounded-2xl mt-4 px-1 py-3 flex flex-wrap gap-3 ">
      
         {/* Card 1: Total Assets */}
         <AssetCard

@@ -8,7 +8,7 @@ const AssetsManagement = () => {
     <div>
       <AssetManagementPanel />
       <AssetsCards />
-      <div className="flex mt-2 gap-2 justify-between">
+      <div className="flex flex-col 2xl:flex-row mt-2 gap-2 justify-between">
       <Categories />
         {/* Recent Activity Component */}
         <RecentActivity />
