@@ -1,0 +1,36 @@
+.bg-total-asset {
+    background: linear-gradient(288.14deg, rgba(255, 255, 255, 0.33) -0.1%, rgba(10, 138, 231, 0.33) 333.46%);
+}
+.bg-active-asset {
+    background: linear-gradient(288.14deg, rgba(255, 255, 255, 0.33) -0.1%, rgba(27, 169, 103, 0.33) 333.46%);
+}
+.bg-disabled-asset {
+    background: linear-gradient(288.14deg, rgba(255, 255, 255, 0.33) -0.1%, rgba(234, 35, 64, 0.33) 333.46%);
+}
+
+/* Circular Progress Bar Styles */
+.circular-progress {
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 50%;
+    border: 10px solid transparent;
+    background: conic-gradient(#4caf50 calc(var(--percentage) * 1%), #ccc 0);
+    transform: rotate(-90deg);
+    /* To start from top */
+}
+
+.circular-progress::-webkit-progress-bar {
+    background-color: transparent;
+}
+
+.circular-progress::-webkit-progress-value {
+    background-color: transparent;
+    border-radius: 50%;
+    background: conic-gradient(#4caf50 calc(var(--percentage) * 1%), #ccc 0);
+}
+
+.circular-progress::-moz-progress-bar {
+    background-color: transparent;
+    border-radius: 50%;
+    background: conic-gradient(#4caf50 calc(var(--percentage) * 1%), #ccc 0);
+}
